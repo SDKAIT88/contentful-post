@@ -5,7 +5,10 @@ import { GET_POSTS } from '@/lib/queries';
 import Link from 'next/link';
 
 export default async function PostsPage() {
-  const { data } = await client.query({ query: GET_POSTS });
+  const { data } = await client.query({ 
+    query: GET_POSTS,
+    // fetchPolicy: 'no-cache', 
+  });
 
   return (
     <div>
