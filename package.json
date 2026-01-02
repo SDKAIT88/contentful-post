@@ -9,6 +9,9 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@apollo/client": "^4.0.11",
+    "@contentful/rich-text-react-renderer": "^16.1.6",
+    "graphql": "^16.12.0",
     "next": "16.1.1",
     "react": "19.2.3",
     "react-dom": "19.2.3"
